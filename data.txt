@@ -1,0 +1,2 @@
+Hej! Detta är text som skrivs till filen.
+Python är kul!
